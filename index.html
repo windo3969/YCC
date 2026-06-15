@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>써치 SEARCH — 기자단 아카이브</title>
+  <meta name="description" content="독립 기자단 써치(SEARCH)가 찾아낸 이야기. 경제·자기계발·AI·사회·인문·오피니언." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 바 -->
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <button class="brand" data-clear>
+        <span class="brand-mark" aria-hidden="true">◍</span>
+        <span class="brand-name">써치</span>
+        <span class="brand-en">SEARCH</span>
+      </button>
+      <nav class="nav" id="nav"></nav>
+    </div>
+  </header>
+
+  <!-- 히어로 + 검색 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">독립 기자단 · 우리가 찾아낸 이야기</p>
+      <h1 class="hero-title">궁금한 건<br />끝까지 <span class="hl">써치</span>합니다</h1>
+      <div class="search">
+        <span class="search-ico" aria-hidden="true">⌕</span>
+        <input id="search" class="search-input" placeholder="기사·키워드·기자 이름으로 검색" aria-label="기사 검색" />
+        <button id="clear" class="search-clear" aria-label="검색어 지우기" style="display:none">×</button>
+      </div>
+      <p class="result-line" id="resultLine"></p>
+    </div>
+  </section>
+
+  <!-- 카테고리 칩 -->
+  <div class="chips wrap" id="chips"></div>
+
+  <!-- 메인 배너 (기본 화면) -->
+  <section class="wrap featured" id="featured" style="display:none"></section>
+
+  <!-- 카드 그리드 -->
+  <main class="wrap" id="main"></main>
+
+  <!-- 푸터 -->
+  <footer class="footer wrap">
+    <span class="brand-mark" aria-hidden="true">◍</span>
+    <span>써치 SEARCH — 기자단 아카이브</span>
+    <span class="footer-dim">© 2026 SEARCH</span>
+  </footer>
+
+  <!-- 기사 상세 오버레이 -->
+  <div id="overlay"></div>
+
+  <script src="articles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
